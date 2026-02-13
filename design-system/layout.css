@@ -1,0 +1,128 @@
+/**
+ * KodNest — Layout Structure
+ * [Top Bar] → [Context Header] → [Primary Workspace + Secondary Panel] → [Proof Footer]
+ */
+
+/* ─── Top Bar ─── */
+.kn-topbar {
+  height: var(--layout-topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-md);
+  background: var(--color-bg-elevated);
+  border-bottom: var(--border);
+}
+
+.kn-topbar__left {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--text-body);
+}
+
+.kn-topbar__center {
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+}
+
+.kn-topbar__right {
+  /* Status badge */
+}
+
+/* ─── Context Header ─── */
+.kn-context-header {
+  padding: var(--space-lg) var(--space-md) var(--space-md);
+  max-width: var(--text-body-max);
+}
+
+.kn-context-header__headline {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline);
+  font-weight: var(--text-headline-weight);
+  line-height: var(--text-headline-line);
+  letter-spacing: var(--letter-spacing-tight);
+  margin: 0 0 var(--space-xs);
+}
+
+.kn-context-header__subtext {
+  font-size: var(--text-subhead);
+  line-height: var(--text-subhead-line);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* ─── Main Content Area (Workspace + Panel) ─── */
+.kn-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  padding: 0 var(--space-md) var(--space-md);
+}
+
+/* ─── Primary Workspace (70%) ─── */
+.kn-workspace {
+  flex: 0 0 var(--layout-workspace-ratio);
+  max-width: var(--layout-workspace-ratio);
+  padding-right: var(--space-md);
+}
+
+/* ─── Secondary Panel (30%) ─── */
+.kn-panel {
+  flex: 0 0 var(--layout-panel-ratio);
+  max-width: var(--layout-panel-ratio);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.kn-panel__step {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--color-text-secondary);
+}
+
+.kn-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+/* ─── Proof Footer (persistent bottom) ─── */
+.kn-proof-footer {
+  position: sticky;
+  bottom: 0;
+  height: var(--layout-footer-height);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-md);
+  background: var(--color-bg-elevated);
+  border-top: var(--border);
+}
+
+.kn-proof-footer__checklist {
+  display: flex;
+  gap: var(--space-lg);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--text-caption);
+}
+
+.kn-proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+/* ─── Page Shell ─── */
+.kn-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.kn-page__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

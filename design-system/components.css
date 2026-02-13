@@ -1,0 +1,174 @@
+/**
+ * KodNest — Component Styles
+ * Same hover effect and border radius everywhere.
+ * Clean borders, no drop shadows.
+ */
+
+/* ─── Buttons ─── */
+.kn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-body);
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: var(--border);
+  background: transparent;
+  color: var(--color-text);
+  transition: border-color var(--transition), background-color var(--transition), color var(--transition);
+}
+
+.kn-btn:hover {
+  background: var(--color-bg-hover);
+}
+
+.kn-btn--primary {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #FFFFFF;
+}
+
+.kn-btn--primary:hover {
+  background: #700000;
+  border-color: #700000;
+  color: #FFFFFF;
+}
+
+.kn-btn--secondary {
+  /* Outlined — default state is already outlined */
+}
+
+/* ─── Inputs ─── */
+.kn-input {
+  width: 100%;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--color-bg-elevated);
+  transition: border-color var(--transition);
+}
+
+.kn-input:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+}
+
+.kn-input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+/* ─── Textarea ─── */
+.kn-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* ─── Cards ─── */
+.kn-card {
+  padding: var(--space-md);
+  background: var(--color-bg-elevated);
+  border: var(--border);
+  border-radius: var(--radius);
+}
+
+/* ─── Status Badge ─── */
+.kn-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: var(--border);
+}
+
+.kn-badge--not-started {
+  color: var(--color-text-secondary);
+}
+
+.kn-badge--in-progress {
+  color: var(--color-warning);
+  border-color: var(--color-warning);
+}
+
+.kn-badge--shipped {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+/* ─── Prompt Box (copyable) ─── */
+.kn-prompt-box {
+  padding: var(--space-sm);
+  font-family: monospace;
+  font-size: var(--text-caption);
+  line-height: 1.6;
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  position: relative;
+}
+
+.kn-prompt-box__copy {
+  position: absolute;
+  top: var(--space-xs);
+  right: var(--space-xs);
+}
+
+/* ─── Checkbox (Proof Footer) ─── */
+.kn-checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--text-caption);
+  cursor: pointer;
+}
+
+.kn-checkbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-accent);
+}
+
+/* ─── Error State ─── */
+.kn-error {
+  padding: var(--space-md);
+  border: var(--border);
+  border-color: var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-bg-elevated);
+}
+
+.kn-error__title {
+  font-weight: 500;
+  margin: 0 0 var(--space-xs);
+}
+
+.kn-error__message {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-text-secondary);
+  font-size: var(--text-caption);
+}
+
+.kn-error__action {
+  font-size: var(--text-caption);
+  color: var(--color-accent);
+}
+
+/* ─── Empty State ─── */
+.kn-empty {
+  padding: var(--space-lg);
+  text-align: center;
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--color-bg-elevated);
+}
+
+.kn-empty__message {
+  margin: 0 0 var(--space-md);
+  color: var(--color-text-secondary);
+  font-size: var(--text-body);
+}
